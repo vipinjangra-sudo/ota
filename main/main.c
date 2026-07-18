@@ -14,9 +14,9 @@
 #include "esp_http_server.h"
 
 // --- Fill these in ---
-#define WIFI_SSID    "shree shyam ji 2.5g"
-#define WIFI_PASS    "shreeshyam02"
-#define FIRMWARE_URL "https://raw.githubusercontent.com/<vipinjangra-sudo>/<ota>/main/build/firmware.bin"
+#define WIFI_SSID    "shree shyam 4G+"
+#define WIFI_PASS    "shreeshyam04"
+#define FIRMWARE_URL "https://github.com/vipinjangra-sudo/ota/releases/download/vo.o.1/firmware.bin"
 
 static const char *TAG = "OTA_WEB";
 
